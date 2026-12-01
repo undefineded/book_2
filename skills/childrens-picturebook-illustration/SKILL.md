@@ -77,6 +77,7 @@ Apply these constraints to this project. The user's latest confirmed correction 
 
 - **Book format:** 40-page picture book for ages 4–8 and shared parent-child reading. All pages, front/back covers and chapter openers use 1:1 square canvases. Chapter ranges are P3–P12 (habitats), P13–P20 (birdsong), P21–P29 (body skills) and P30–P36 (daily life and the return journey); P1–P2 are opening material and P37–P40 are closing material. Use the [chapter comparison](../../鸟类绘本/章节重排与前后对照.md) to match older references by page title before applying the new numbers.
 - **Xiaoman / 小满:** a five-year-old girl with short hair and a small cloth backpack containing a notebook and colored pencils. Lock her age, face, haircut, bag and its contents across pages. Clothing and footwear MUST adapt to habitat, weather and activity: canvas/sports shoes on dry grassland, sturdy walking shoes and trousers in scrub, rain boots at streams or on muddy ground, warm clothing in cold environments, and light comfortable clothing indoors. Hats are used for sun, cold or rain as needed. Yellow rain boots are a wet-environment option, not a fixed character identifier.
+- **鸟类绘本小满的面部标准：** 对照确认的[朝左立绘](../../鸟类绘本/试画/小满-朝左侧视-测试图.png)及[朝右立绘](../../鸟类绘本/试画/小满-朝右侧视-测试图.png)，鼻梁与脸颊无雀斑，颧部保留小范围、低饱和且自然晕开的浅桃色。修订时整个人物统一重绘，面部、耳朵、脖子、手和可见四肢同受场景光照，保持原页动作、表情、视线、服饰和道具连续。
 - **Yuyu / 羽羽:** a hoopoe bird book sprite with golden-brown feathers. Its crest rises or relaxes to express emotion; its tail feathers resemble a bookmark. Preserve these two magical identifiers, while retaining a recognizably bird-like body and clear, child-friendly expressions. Retain the approved small rust-red book pendant on a thin neck cord, with a gold border and feather emblem. Let its position and partial occlusion follow the pose; do not silently omit it or substitute it for the bookmark tail.
 - **Yuyu / 羽羽 — visual model lock:** Yuyu is always a hoopoe, never a cockatiel/parrot. It has a warm buff-to-golden-brown body, a long slender slightly down-curved black bill, broad black-and-cream zebra-barred wings, and a fan-shaped cinnamon crest with distinct black tips. The crest may open or relax with emotion; the long tail ends in a bookmark-like ribbon/feather. Keep these identifiers in every appearance. **Never give Yuyu a cockatiel's round yellow face, orange cheek patches, short hooked parrot beak, or smooth all-yellow crest.**
 - **Cuckoo clue / 布谷鸟声音线索 — visual model lock:** The cuckoo is separate from Yuyu. The confirmed species features are: smooth uncrested slate-gray head and breast, dark gray-brown folded wings, pale belly with fine dark horizontal bars, yellow eye ring, slender straight bill, long dark tail with pale spots. When singing visibly, BOTH feet grip a branch, the body sits side-on roughly horizontally, the beak opens and the head lifts slightly. It does not cling vertically to a trunk like a woodpecker. Simplify into a cute cartoon without losing these identifiers. On pages needing only a hint, use two small golden note icons, sound rings or a distant silhouette. Keep it secondary unless the story centers on it.
@@ -169,7 +170,7 @@ Use the [formal savanna manuscript](../../非洲草原绘本/制图剧本.md), [
 ## 文件命名与当前项目
 
 - 鸟类本轮允许改动构图并缩小主体：四边约12%—15%连续自然环境缓冲，核心人物动物向内收，装订侧额外避让，逐页检查实际边距。开放精装书要有左右朝上内页、中间书槽、纸堆下薄封皮；封面小满站在一侧书页上，不再站书脊或竖直封皮边。此最新要求优先于下文旧封面提示词。
-- 鸟类录音机以[用户确认的P24造型与手部比例](../../鸟类绘本/制图参考/README.md)为唯一标准：深灰竖式小机身、单个圆形灰色防风毛罩、小屏、小红键与下部圆形控制区。P24原图不改，其他页统一同款与人物尺度；桌面与收纳状态也不能换款或变大音箱。每景一台，不复制包外设备。
+- 鸟类录音机以[用户确认的P24造型与手部比例](../../鸟类绘本/制图参考/README.md)为唯一标准：深灰竖式小机身、单个圆形灰色防风毛罩、小屏、小红键与下部圆形控制区。重绘P24人物时沿用原录音机的造型、尺度及持握关系。各页的手持、桌面与收纳状态统一同款与人物尺度，每景一台。
 
 - 当前文件范围和逐页索引见[仓库README](../../README.md)；文件页码用于排序，不渲染到标题中。
 - 雨林按`热带雨林绘本/正式素材/P页码｜标题/`归档，每页保存`无字图-1254px.png`、`标题与正文-透明底.png`及有需要的专用纸签。来源与实际尺寸核对后逐字节保存，不为凑尺寸缩放场景。
@@ -177,7 +178,7 @@ Use the [formal savanna manuscript](../../非洲草原绘本/制图剧本.md), [
 - P15标题正文与百科采用P16参考的饱满手写笔触和暖棕配色，不回退到偏细僵直的文字风格。文字修订保持原文案与无字画面；新文字层按工具实际输出尺寸保存，不为对齐存量宽度插值放大。
 - 草原P1—P40正式无字图已按[草原剧本](../../非洲草原绘本/制图剧本.md)和[草原约束](../../非洲草原绘本/制图约束规范.md)完成；独立文字层和阅读PDF尚未完成，不把剧本文案或无字图范围误报为分层成品。
 - 文字分层、特殊页、字形修订和PDF要求见[图片生产与验收规范](references/image-production.md)。不交付合画重复文件、扩图、超清、旧版、工具缓存或历史制作记录。
-- 鸟类按新编号保留已确认的P35三只火烈鸟和蓝灰湖水、P32双手在身前捧本的站姿、P36坐姿播放录音；正式图片以[素材索引](../../鸟类绘本/正式素材/README.md)列出的当前文件为准。新旧编号用章节对照表核对，雨林页码不随鸟类重排变化。
+- 鸟类按新编号保留已确认的P35三只火烈鸟和蓝灰湖水、P36坐姿播放录音。P19让小满在栈道中段偏前站稳，身体直立，以四分之三侧面看向黑水鸡，前景留出栈道。P32采用双脚踩实、双手在身前捧本的侧身蹲姿。正式图片以[素材索引](../../鸟类绘本/正式素材/README.md)列出的当前文件为准。新旧编号用章节对照表核对，雨林页码不随鸟类重排变化。
 - 更新已命名文件前核实当前Git提交可恢复原文件。只修改用户指定范围，将跨页适用的新规则记录进本Skill。
 - 用户要求同步上传时，验收后提交、推送并核实远端；没有上传授权时仅保存本地。只在用户明确要求时重置Git历史。
 
